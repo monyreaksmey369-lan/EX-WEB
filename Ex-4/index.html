@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="dashboard" role="application">
+      <header class="app-header" aria-label="App header">
+      <div class="brand">
+        <div class="logo">DB</div>
+        <div>
+          <h1>Acme Analytics</h1>
+        <div class="muted">Overview dashboard</div>
+        </div>
+      </div>
+      <div class="search" aria-hidden>
+        <input aria-label="Search" placeholder="Search dashboards, reports, users..." />
+      </div>
+
+      <div class="header-actions">
+        <button title="Notifications">🔔</button>
+        <button title="Account">👤</button>
+      </div>
+      </header>
+    
+      <aside class="sidebar" aria-label="Sidebar navigation">
+          <nav class="nav" aria-label="Main navigation">
+            <a href="#" class="active">🏠 Dashboard</a>
+            <a href="#">📊 Reports</a>
+            <a href="#">💬 Messages</a>
+            <a href="#">⚙️ Settings</a>
+          </nav>
+          <div class="profile">
+            <img src="s1.jpg" alt="profile avatar" style="border-radius:8px;width:40px;height:40px;object-fit:cover;">
+          <div>
+            <div style="font-weight:600">Reaksmey</div>
+            <div class="muted" style="font-size:13px">Product Manager</div>
+          </div>
+          </div>
+      </aside>
+      <main class="content" tabindex="0">
+
+      <section class="card kpi" aria-label="Key metrics">
+        <div class="stat card" style="background:linear-gradient(180deg, rgba(124,92,255,0.12), rgba(7,12,24,0.02))">
+          <div class="muted">Active users</div>
+          <div style="display:flex;align-items:center;gap:12px"><div style="font-size:22px;font-weight:700">28.4k</div><div class="muted">+3.2% <span class="spark">↑</span></div></div>
+        </div>
+        <div class="stat card">
+          <div class="muted">Monthly revenue</div>
+          <div style="display:flex;align-items:center;gap:12px"><div style="font-size:22px;font-weight:700">$72.4k</div><div class="muted">+8.1% <span class="spark">↑</span></div></div>
+        </div>
+        <div class="stat card">
+          <div class="muted">Conversion</div>
+          <div style="display:flex;align-items:center;gap:12px"><div style="font-size:22px;font-weight:700">4.9%</div><div class="muted">-0.3% <span class="spark">↓</span></div></div>
+        </div>
+        <div class="stat card">
+          <div class="muted">Server uptime</div>
+          <div style="display:flex;align-items:center;gap:12px"><div style="font-size:22px;font-weight:700">99.98%</div><div class="muted">Stable</div></div>
+        </div>
+      </section>
+
+      <section class="card chart-large" aria-label="Main chart">
+        <h3>Traffic (last 30 days)</h3>
+        <img src="s3.png" alt="pic traffic" style="width: 400px;padding: 30px;">
+      </section>
+
+      <section class="card chart-small-1" aria-label="Secondary metric">
+        <h3>Tickes By Types</h3>
+        <img src="s2.png" alt="pic traffic" style="border-radius: 5px;width: 400px;padding: 30px;">
+      </section>
+
+      <section class="card table" aria-label="Recent signups">
+        <h3>Recent signups</h3>
+        <p class="lead">Newest users who joined your product</p>
+        <div style="margin-top:10px;overflow:auto">
+          <table>
+            <thead>
+              <tr><th>Name</th><th>Email</th><th>Plan</th><th>Date</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Alice Nguyen</td><td>alice@example.com</td><td>Pro</td><td>2025-11-06</td></tr>
+              <tr><td>Mohammad Ali</td><td>mohammad@example.com</td><td>Free</td><td>2025-11-05</td></tr>
+              <tr><td>Sophia Chen</td><td>sophia@example.com</td><td>Pro</td><td>2025-11-03</td></tr>
+              <tr><td>John Doe</td><td>john@example.com</td><td>Enterprise</td><td>2025-10-28</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card tasks" aria-label="To-dos and activity">
+        <h3>Tasks & Activity</h3>
+        
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <div><strong>Create Q4 report</strong><div class="muted" style="font-size:13px">Assigned to: Reaksmey</div></div>
+            <div class="muted">Due Nov 10</div>
+          </div>
+
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <div><strong>Release v2.3.0</strong><div class="muted" style="font-size:13px">Assigned to: Eng</div></div>
+            <div class="muted">Due Nov 15</div>
+          </div>
+
+      </section>
+
+    </main>
+       
+        
+    </div>
+</body>
+</html>
